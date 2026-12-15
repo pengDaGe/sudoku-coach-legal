@@ -11,14 +11,14 @@
   <main class="wrap">
     <p class="eyebrow">Sudoku</p>
     <h1>Privacy Policy</h1>
-    <p class="meta">Effective date: December 8, 2026 · Last updated: December 9, 2026</p>
+    <p class="meta">Effective date: December 8, 2026 · Last updated: December 15, 2026</p>
 
     <section id="en">
       <p>
         This Privacy Policy describes how the iOS application <strong>Sudoku</strong>
         (“the App”), published by the developer of Sudoku (“we”, “us”), handles information.
-        The App is designed to keep your puzzle progress on your device and not to operate a
-        user account system or advertising profile.
+        The App is designed to keep your puzzle progress on your device, optionally copy it to
+        your own iCloud, and not to operate a user account system or advertising profile.
       </p>
 
       <h2>1. Who this policy covers</h2>
@@ -31,20 +31,38 @@
       <h2>2. Information we collect</h2>
       <p>
         <strong>We do not collect personal information on our own servers.</strong>
-        The App has no sign-in, no cloud sync, and no developer-operated backend for user data.
+        The App has no sign-in and no developer-operated backend for user data.
       </p>
       <p>Information that may exist only on your device includes:</p>
       <ul>
-        <li>Puzzle progress, notes, undo history, and completion status</li>
-        <li>Daily explanation quota counters and streak dates</li>
+        <li>Puzzle progress, notes, undo history, and completion status for Learn and Compete games</li>
+        <li>Per-game explanation counters and streak dates</li>
         <li>Lesson completion markers</li>
-        <li>Preference settings (appearance, conflict highlighting, timer, haptics, language)</li>
+        <li>Compete statistics (for example games started, completed, best score, and best time)</li>
+        <li>Preference settings (appearance, timer display, digit remaining display, haptics, language, and iCloud Sync)</li>
         <li>Widget snapshot data shared locally through an App Group on the same device</li>
       </ul>
       <p>
         This information stays in the App’s local storage (and the local App Group used by the
-        widget). Uninstalling the App deletes that local progress.
+        widget). If iCloud Sync is turned off, or you are not signed in to iCloud, uninstalling
+        the App deletes that local progress.
       </p>
+
+      <h2>2.1 iCloud Sync (optional)</h2>
+      <p>
+        If you are signed in to iCloud and leave <strong>iCloud Sync</strong> turned on in
+        Settings, the App copies your puzzle progress, notes, undo history, completion dates,
+        lesson completion markers, Compete statistics, and the timer and digit-count display
+        settings to <strong>your own private iCloud storage</strong>, using Apple’s iCloud
+        key-value storage and CloudKit private database. This lets your other devices that use
+        the same Apple ID show the same progress.
+      </p>
+      <ul>
+        <li>The data is stored in your iCloud account, under Apple’s privacy policy and your iCloud storage quota.</li>
+        <li>We cannot read it: it is not sent to any server we operate, and we cannot access your private iCloud data.</li>
+        <li>Subscription status, language, appearance, and haptics settings are not synced.</li>
+        <li>You can turn iCloud Sync off at any time in Settings. Data already in iCloud stays there until you remove it in iOS Settings &gt; [your name] &gt; iCloud &gt; Storage &gt; Manage Account Storage (or Manage Storage), then look for Sudoku.</li>
+      </ul>
 
       <h2>3. Purchases and subscriptions</h2>
       <p>
@@ -69,7 +87,9 @@
       <p>
         The App does not request App Tracking Transparency permission and does not use the
         advertising identifier for tracking. Core play works without granting special privacy
-        permissions.
+        permissions. When iCloud Sync is on, the App may use silent Apple push notifications so
+        that CloudKit can wake the App to fetch remote changes; those notifications are not used
+        for marketing.
       </p>
 
       <h2>6. Children</h2>
@@ -82,15 +102,18 @@
       <h2>7. Data retention and deletion</h2>
       <p>
         Local progress remains on your device until you delete it in the App (where available)
-        or uninstall the App. Because we do not host user accounts, there is no cloud account
-        for us to delete. To remove local data, delete the App from your device. Subscription
-        billing and cancellation are managed in iOS Settings &gt; Apple ID &gt; Subscriptions.
+        or uninstall the App. Because we do not host user accounts, there is no account on our
+        side for us to delete. If you used iCloud Sync, a copy of your progress also remains in
+        your own iCloud until you delete it in iOS Settings as described in section 2.1.
+        Subscription billing and cancellation are managed in iOS Settings &gt; [your name] &gt;
+        Subscriptions.
       </p>
 
       <h2>8. International processing</h2>
       <p>
         Apple may process purchase-related data according to Apple’s policies and your storefront.
-        The App itself is intended to keep gameplay state on-device.
+        The App itself keeps gameplay state on-device, plus your own iCloud if you use iCloud
+        Sync; Apple processes iCloud data under its own policies.
       </p>
 
       <h2>9. Changes</h2>
